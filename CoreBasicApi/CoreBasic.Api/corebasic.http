@@ -1,0 +1,30 @@
+GET http://localhost:5235/games
+
+###
+
+GET http://localhost:5235/games/1
+
+###
+
+POST http://localhost:5235/games
+Content-Type: application/json
+
+{
+    "name":"super mario",
+    "genre":"platfomwe",
+    "price": 59.99,
+    "releaseDate": "2024-01-01"
+
+} 
+
+###
+
+PUT http://localhost:5235/games/1
+Content-Type: application/json
+
+{
+    "name":"super mario1",
+    "genre":"platfomwe",
+    "price": 59.99,
+    "releaseDate": "2024-01-01"
+}
